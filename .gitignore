@@ -1,0 +1,19 @@
+## .NET build artifacts
+bin/
+obj/
+
+## IDE
+.vs/
+.vscode/
+.idea/
+
+## User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## OS
+.DS_Store
+Thumbs.db
